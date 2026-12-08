@@ -250,7 +250,7 @@ sass:
 # -----------------------------------------------------------------------------
 
 jekyll-minifier:
-  exclude: ["robots.txt"]
+  exclude: ["robots.txt", "assets/html/gw-manifold/*"]
   uglifier_args:
     harmony: true
 
